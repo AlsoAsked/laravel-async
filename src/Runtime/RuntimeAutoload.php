@@ -61,6 +61,8 @@ new class() {
             throw new InvalidArgumentException('No application base path provided in child process.');
         }
 
+        require_once $basePath . '/bootstrap/app.php';
+
         $app = new Application($basePath);
 
         $app->singleton(
